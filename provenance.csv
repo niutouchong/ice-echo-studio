@@ -1,0 +1,14 @@
+id,item,origin,source,delivered,third_party_asset,credit,authorization_record
+IE-A01,头部皮肤与耳鼻颈部,本项目本地生成的原创控制网格和材质,02_assets/source/face.py + surfacing.py,01_project/IceEcho.blend,否,待签约方确认,rights.md
+IE-A02,眼睛口腔与牙齿,本项目独立网格及形态键,02_assets/source/vision.py + voice.py,01_project/IceEcho.blend,否,待签约方确认,rights.md
+IE-A03,头发眉睫短须与帽缘毛,本项目原生曲线和纤维网格,02_assets/source/vellus.py + vision.py + arctic.py,01_project/IceEcho.blend,否,待签约方确认,rights.md
+IE-A04,防寒服手套裤靴护目镜,本项目程序化建模和原生 PBR 材质,02_assets/source/parka.py + mittens.py + pants.py + arctic.py,01_project/IceEcho.blend,否,待签约方确认,rights.md
+IE-A05,背包织带探针和腕表,本项目原始部件和材质,02_assets/source/ruck.py + sensors.py,01_project/IceEcho.blend,否,待签约方确认,rights.md
+IE-A06,雪原冰脊营地旗标和呼气,本项目原始网格和节点,02_assets/source/icefield.py + frost.py,01_project/IceEcho.blend,否,待签约方确认,rights.md
+IE-A07,骨架约束表情与动作,本项目自行定义的骨架和关键帧,02_assets/source/skeleton.py + bind.py + moves.py,01_project/IceEcho.blend,否,待签约方确认,rights.md
+IE-A08,相机照明与分镜,本项目布光和镜头曲线,02_assets/source/lenses.py + production.py,01_project/IceEcho.blend,否,待签约方确认,rights.md
+IE-A09,原始渲染与视频,本项目原生场景直接渲染并编码,05_edit/render.py + assemble.py,04_render + 07_output,否,待签约方确认,rights.md
+IE-A10,风声动作声与白雾呼气声,固定种子本地合成音效,06_audio/foley.py,06_audio,否,待签约方确认,rights.md
+IE-A11,预览技术图注和图形,程序生成五乘七点阵字形与几何线条,05_edit/plates.py + rig_panel.py,08_preview,否,待签约方确认,rights.md
+IE-A12,技术视图和绑定演示,参考工程内控制网格与求值轨迹,05_edit/studio.py + rig_trace.py + rig_panel.py,08_preview/asset,否,待签约方确认,rights.md
+IE-A13,生产与核验脚本,本项目本地编写和调试,02_assets/source + 05_edit + 06_audio/foley.py + verify.py,脚本原文,否,待签约方确认,rights.md

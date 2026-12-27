@@ -1,0 +1,524 @@
+{
+  "blender": "4.5.18 LTS",
+  "checks": [
+    "01_linked_shots",
+    "02_self_contained",
+    "03_components_and_pbr",
+    "04_anatomy",
+    "05_groom",
+    "06_controls",
+    "07_base_and_weights",
+    "08_full_body_motion",
+    "09_lance_and_snow",
+    "10_face_and_readout",
+    "11_production_fingerprints"
+  ],
+  "results": {
+    "01_linked_shots": {
+      "cuts": [
+        [
+          1,
+          "S01 | Traverse"
+        ],
+        [
+          53,
+          "S02 | Sounding"
+        ],
+        [
+          105,
+          "S03 | Call"
+        ]
+      ],
+      "frames": 156,
+      "fps": 24,
+      "seconds": 6.5,
+      "objects": 625
+    },
+    "02_self_contained": {
+      "external_paths": 0,
+      "textures": "native procedural and vertex attributes",
+      "actions": 25,
+      "collections": 25
+    },
+    "03_components_and_pbr": {
+      "parts": {
+        "A | Expedition parka": 74,
+        "B | Wind hood": 8,
+        "C | Insulated trousers": 24,
+        "D | Crampon boots": 96,
+        "E | Mitts": 61,
+        "A | Glacier goggles": 20,
+        "B | Rucksack": 49,
+        "C | Webbing": 33,
+        "D | Ice lance": 65,
+        "E | Wrist terminal": 35
+      },
+      "materials": 54,
+      "modifiers": {
+        "ARMATURE": 506,
+        "SOLIDIFY": 111,
+        "BEVEL": 349,
+        "WELD": 6
+      }
+    },
+    "04_anatomy": {
+      "eye_objects": 6,
+      "oral_objects": 20,
+      "visible_teeth": 16,
+      "skin_vertices": 98712
+    },
+    "05_groom": {
+      "Hair": 24239,
+      "Brow": 1536,
+      "Hood": 32961,
+      "Lash": 288,
+      "Beard": 6925
+    },
+    "06_controls": {
+      "bones": 63,
+      "deforming_bones": 54,
+      "constraints": {
+        "LIMIT_ROTATION": 31,
+        "IK": 4,
+        "COPY_ROTATION": 4
+      },
+      "drivers": 22
+    },
+    "07_base_and_weights": {
+      "mesh_vertices": 767843,
+      "polygons": 724067,
+      "quads": 705065,
+      "weighted_vertices": 569751,
+      "blended_vertices": 101953,
+      "weight_sum": 1.0
+    },
+    "08_full_body_motion": {
+      "frames": 156,
+      "evaluated_geometry_frames": 156,
+      "max_ik_error_mm": [
+        0.0595709,
+        0.066407,
+        0.0004719,
+        0.0004904
+      ],
+      "max_grip_error_mm": 0.0,
+      "pelvis_left_wrist_head_span_cm": [
+        16.61,
+        26.9316,
+        18.9887
+      ]
+    },
+    "09_lance_and_snow": {
+      "contact": 53,
+      "deepest_frame": 74,
+      "depth_cm": 20.701056,
+      "tip_to_rig_max_error_mm": 0.0011148,
+      "post_contact_xy_span_mm": [
+        0.0005913,
+        0.0004578
+      ]
+    },
+    "10_face_and_readout": {
+      "channels": [
+        "Blink",
+        "Focus",
+        "Call"
+      ],
+      "samples": {
+        "1": {
+          "probe_tip_cm": [
+            -32.349072,
+            2.393479,
+            11.721791
+          ],
+          "expression": [
+            0.0,
+            0.127,
+            0.0
+          ],
+          "wrist_cm": [
+            21.112,
+            -13.401,
+            107.313
+          ],
+          "camera": "S01"
+        },
+        "21": {
+          "probe_tip_cm": [
+            -28.753065,
+            -39.05381,
+            16.886999
+          ],
+          "expression": [
+            0.0,
+            0.195,
+            0.00074
+          ],
+          "wrist_cm": [
+            28.3432,
+            -17.7328,
+            101.1841
+          ],
+          "camera": "S01"
+        },
+        "26": {
+          "probe_tip_cm": [
+            -27.895199,
+            -49.653831,
+            16.53266
+          ],
+          "expression": [
+            1.0,
+            0.0,
+            0.00145
+          ],
+          "wrist_cm": [
+            28.5441,
+            -19.8729,
+            99.7964
+          ],
+          "camera": "S01"
+        },
+        "36": {
+          "probe_tip_cm": [
+            -28.520498,
+            -57.72472,
+            10.354676
+          ],
+          "expression": [
+            0.0,
+            0.24359,
+            0.00397
+          ],
+          "wrist_cm": [
+            27.1472,
+            -24.4553,
+            97.3656
+          ],
+          "camera": "S01"
+        },
+        "52": {
+          "probe_tip_cm": [
+            -29.921358,
+            -54.184799,
+            0.536329
+          ],
+          "expression": [
+            0.0,
+            0.60689,
+            0.01228
+          ],
+          "wrist_cm": [
+            27.4045,
+            -30.3132,
+            97.203
+          ],
+          "camera": "S01"
+        },
+        "53": {
+          "probe_tip_cm": [
+            -29.940212,
+            -54.092026,
+            2.3e-05
+          ],
+          "expression": [
+            0.0,
+            0.61734,
+            0.01302
+          ],
+          "wrist_cm": [
+            27.6603,
+            -30.7752,
+            97.292
+          ],
+          "camera": "S02"
+        },
+        "67": {
+          "probe_tip_cm": [
+            -29.940201,
+            -54.092014,
+            -12.447998
+          ],
+          "expression": [
+            0.0,
+            0.93292,
+            0.1525
+          ],
+          "wrist_cm": [
+            30.5677,
+            -40.5667,
+            94.2085
+          ],
+          "camera": "S02"
+        },
+        "71": {
+          "probe_tip_cm": [
+            -29.940178,
+            -54.092018,
+            -18.803999
+          ],
+          "expression": [
+            0.0,
+            0.973,
+            0.223
+          ],
+          "wrist_cm": [
+            30.7984,
+            -43.1379,
+            93.2042
+          ],
+          "camera": "S02"
+        },
+        "74": {
+          "probe_tip_cm": [
+            -29.940182,
+            -54.092041,
+            -20.701056
+          ],
+          "expression": [
+            0.0,
+            0.96253,
+            0.19509
+          ],
+          "wrist_cm": [
+            30.727,
+            -44.386,
+            92.75
+          ],
+          "camera": "S02"
+        },
+        "79": {
+          "probe_tip_cm": [
+            -29.94017,
+            -54.092041,
+            -19.064009
+          ],
+          "expression": [
+            0.0,
+            0.76027,
+            0.092
+          ],
+          "wrist_cm": [
+            30.1137,
+            -45.14,
+            92.9569
+          ],
+          "camera": "S02"
+        },
+        "80": {
+          "probe_tip_cm": [
+            -29.940199,
+            -54.092037,
+            -18.93305
+          ],
+          "expression": [
+            0.0,
+            0.64462,
+            0.07405
+          ],
+          "wrist_cm": [
+            29.9035,
+            -45.2734,
+            93.2518
+          ],
+          "camera": "S02"
+        },
+        "88": {
+          "probe_tip_cm": [
+            -29.940199,
+            -54.092026,
+            -19.592833
+          ],
+          "expression": [
+            1.0,
+            0.0,
+            0.00437
+          ],
+          "wrist_cm": [
+            26.3461,
+            -48.6325,
+            100.5323
+          ],
+          "camera": "S02"
+        },
+        "94": {
+          "probe_tip_cm": [
+            -29.940197,
+            -54.092033,
+            -18.112333
+          ],
+          "expression": [
+            0.0,
+            0.15387,
+            0.0
+          ],
+          "wrist_cm": [
+            19.1883,
+            -50.5141,
+            109.5509
+          ],
+          "camera": "S02"
+        },
+        "97": {
+          "probe_tip_cm": [
+            -29.940205,
+            -54.092033,
+            -17.083616
+          ],
+          "expression": [
+            0.0,
+            0.35813,
+            0.0
+          ],
+          "wrist_cm": [
+            14.7215,
+            -50.9225,
+            113.6723
+          ],
+          "camera": "S02"
+        },
+        "104": {
+          "probe_tip_cm": [
+            -29.940178,
+            -54.092033,
+            -15.805349
+          ],
+          "expression": [
+            0.0,
+            0.35,
+            0.0
+          ],
+          "wrist_cm": [
+            9.9426,
+            -51.5405,
+            118.8588
+          ],
+          "camera": "S02"
+        },
+        "105": {
+          "probe_tip_cm": [
+            -29.940187,
+            -54.092037,
+            -15.751623
+          ],
+          "expression": [
+            0.0,
+            0.256,
+            0.0
+          ],
+          "wrist_cm": [
+            9.858,
+            -51.5427,
+            119.0945
+          ],
+          "camera": "S03"
+        },
+        "112": {
+          "probe_tip_cm": [
+            -29.940201,
+            -54.092049,
+            -14.997442
+          ],
+          "expression": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "wrist_cm": [
+            9.9191,
+            -50.8753,
+            119.5693
+          ],
+          "camera": "S03"
+        },
+        "123": {
+          "probe_tip_cm": [
+            -29.940187,
+            -54.092033,
+            -11.989037
+          ],
+          "expression": [
+            0.0,
+            0.11721,
+            0.28506
+          ],
+          "wrist_cm": [
+            11.5762,
+            -48.9446,
+            118.2817
+          ],
+          "camera": "S03"
+        },
+        "134": {
+          "probe_tip_cm": [
+            -29.940193,
+            -54.092049,
+            -11.130005
+          ],
+          "expression": [
+            0.0,
+            0.27653,
+            0.962
+          ],
+          "wrist_cm": [
+            14.2272,
+            -47.7793,
+            116.3333
+          ],
+          "camera": "S03"
+        },
+        "149": {
+          "probe_tip_cm": [
+            -29.940201,
+            -54.09203,
+            -11.499313
+          ],
+          "expression": [
+            1.0,
+            0.0,
+            0.03484
+          ],
+          "wrist_cm": [
+            16.5189,
+            -47.0403,
+            114.4733
+          ],
+          "camera": "S03"
+        },
+        "156": {
+          "probe_tip_cm": [
+            -29.940207,
+            -54.092045,
+            -11.624039
+          ],
+          "expression": [
+            0.0,
+            0.13,
+            0.0
+          ],
+          "wrist_cm": [
+            16.771,
+            -46.934,
+            114.218
+          ],
+          "camera": "S03"
+        }
+      }
+    },
+    "11_production_fingerprints": {
+      "mesh_and_material_slots": "c5f9d0ea1819caebf3043a5510b28639f79beb37475abb4972c0ad978b8e83d8",
+      "surface_data": "8c9383bb83a0c7f0df34c9158b8f06fda3cb61b5018eebd03a6bed63e8d18bdf",
+      "bones_and_weights": "985748a36944812b722548cec5cd9d13a617b4f137139700a7b89ea30616935a",
+      "cameras": "93efd1f1c89367ef139c2b2bf620b11a437e570da89b64e86421a4184700433e",
+      "actions": "063b2475de30d6de134dd76ad047a0a9e97d1f8912b102635cc617c709b1af07",
+      "curves": "6345a332f5e708dc526eaebbefae373ed5299acf8b3b6a10016f9a16c63254d3",
+      "shape_keys": "d603d8bd49fec0ee6d150cb62d25f2e1d3f6e363d7f052299a6aed23a0319363",
+      "collections": "cc6b1fc7b5d4ce0af94ba1a1c9010a71b1f7533d7593b0a409c3cbb9ca8d6612"
+    }
+  },
+  "passed": 11,
+  "mode": {
+    "package": false,
+    "deep": true
+  }
+}
