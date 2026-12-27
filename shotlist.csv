@@ -1,0 +1,4 @@
+﻿shot,title,first,last,frames,fps,in_tc,out_tc_exclusive,camera,lens_mm,action,audio,contact_frames,check_frame,source_pattern,proxy
+S01,测线,1,52,52,24,00:00:00:00,00:00:02:04,S01 | Traverse,45.1 → 40.91,从营地前踏过雪面，右臂将探针送向落点，右脚着地后换重心。,风声、外套摩擦、右脚踩雪。,1 / 27 / 52,27,04_render/S01/IceEcho_%04d.png,08_preview/S01/S01_proxy.mp4
+S02,测深,53,104,52,24,00:00:02:04,00:00:04:08,S02 | Sounding,51.1 → 63.5,探针触雪，下蹲压入雪壳。镜头摇升经过手柄指示灯，左腕转向视线。,触雪、冰壳碎裂、仪器响声、衣料摩擦。,53 / 79 / 104,98,04_render/S02/IceEcho_%04d.png,08_preview/S02/S02_proxy.mp4
+S03,呼应,105,156,52,24,00:00:04:08,00:00:06:12,S03 | Call,41.3 → 42.7,读数后眨眼，抬头转向同伴方向，张口呼气，回到警觉神态。,风声、非语音呼气和装备轻响。,105 / 131 / 156,134,04_render/S03/IceEcho_%04d.png,08_preview/S03/S03_proxy.mp4

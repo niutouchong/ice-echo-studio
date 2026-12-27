@@ -1,0 +1,281 @@
+Ice Echo v1.0.0
+Blender 4.5.18 LTS / Apple silicon / FFmpeg 8.1.1
+
+Run from the extracted IceEcho directory.
+
+blender --background --factory-startup --disable-autoexec 01_project/IceEcho.blend --python-exit-code 10 --python verify.py -- --all --deep
+
+Selected unedited check output (local paths and render timings omitted)
+PASS 01 01_linked_shots
+PASS 02 02_self_contained
+PASS 03 03_components_and_pbr
+PASS 04 04_anatomy
+PASS 05 05_groom
+PASS 06 06_controls
+PASS 07 07_base_and_weights
+INSPECTED 26
+INSPECTED 52
+INSPECTED 78
+INSPECTED 104
+INSPECTED 130
+INSPECTED 156
+PASS 08 08_full_body_motion
+PASS 09 09_lance_and_snow
+PASS 10 10_face_and_readout
+PASS 11 11_production_fingerprints
+PASS 12 12_image_sequences
+PASS 13 13_film_and_proxy
+PASS 14 14_synced_audio
+PASS 15 15_control_evidence
+PASS 16 16_frame_alignment
+PASS 17 17_manifest_and_shot_list
+PASS 18 18_file_integrity
+Blender 4.5.18 LTS (hash 4b433dc91dcc built 2026-12-15 01:31:14)
+PASS 19 19_edit_reopen
+ICE_ECHO_OK 19 {"package": true, "deep": true}
+Blender quit
+
+shasum -a 256 -c SHA256SUMS
+
+01_project/IceEcho.blend: OK
+02_assets/README.md: OK
+02_assets/agreement.md: OK
+02_assets/fingerprint.json: OK
+02_assets/native_test.json: OK
+02_assets/provenance.csv: OK
+02_assets/rejection_log.json: OK
+02_assets/rights.md: OK
+02_assets/source/arctic.py: OK
+02_assets/source/bind.py: OK
+02_assets/source/build.py: OK
+02_assets/source/face.py: OK
+02_assets/source/frost.py: OK
+02_assets/source/icefield.py: OK
+02_assets/source/lenses.py: OK
+02_assets/source/mittens.py: OK
+02_assets/source/moves.py: OK
+02_assets/source/pants.py: OK
+02_assets/source/parka.py: OK
+02_assets/source/production.py: OK
+02_assets/source/ruck.py: OK
+02_assets/source/sensors.py: OK
+02_assets/source/setup.py: OK
+02_assets/source/skeleton.py: OK
+02_assets/source/surfacing.py: OK
+02_assets/source/vellus.py: OK
+02_assets/source/vision.py: OK
+02_assets/source/voice.py: OK
+02_assets/third_party.csv: OK
+03_cache/README.md: OK
+04_render/S01/IceEcho_0001.png: OK
+04_render/S01/IceEcho_0002.png: OK
+04_render/S01/IceEcho_0003.png: OK
+04_render/S01/IceEcho_0004.png: OK
+04_render/S01/IceEcho_0005.png: OK
+04_render/S01/IceEcho_0006.png: OK
+04_render/S01/IceEcho_0007.png: OK
+04_render/S01/IceEcho_0008.png: OK
+04_render/S01/IceEcho_0009.png: OK
+04_render/S01/IceEcho_0010.png: OK
+04_render/S01/IceEcho_0011.png: OK
+04_render/S01/IceEcho_0012.png: OK
+04_render/S01/IceEcho_0013.png: OK
+04_render/S01/IceEcho_0014.png: OK
+04_render/S01/IceEcho_0015.png: OK
+04_render/S01/IceEcho_0016.png: OK
+04_render/S01/IceEcho_0017.png: OK
+04_render/S01/IceEcho_0018.png: OK
+04_render/S01/IceEcho_0019.png: OK
+04_render/S01/IceEcho_0020.png: OK
+04_render/S01/IceEcho_0021.png: OK
+04_render/S01/IceEcho_0022.png: OK
+04_render/S01/IceEcho_0023.png: OK
+04_render/S01/IceEcho_0024.png: OK
+04_render/S01/IceEcho_0025.png: OK
+04_render/S01/IceEcho_0026.png: OK
+04_render/S01/IceEcho_0027.png: OK
+04_render/S01/IceEcho_0028.png: OK
+04_render/S01/IceEcho_0029.png: OK
+04_render/S01/IceEcho_0030.png: OK
+04_render/S01/IceEcho_0031.png: OK
+04_render/S01/IceEcho_0032.png: OK
+04_render/S01/IceEcho_0033.png: OK
+04_render/S01/IceEcho_0034.png: OK
+04_render/S01/IceEcho_0035.png: OK
+04_render/S01/IceEcho_0036.png: OK
+04_render/S01/IceEcho_0037.png: OK
+04_render/S01/IceEcho_0038.png: OK
+04_render/S01/IceEcho_0039.png: OK
+04_render/S01/IceEcho_0040.png: OK
+04_render/S01/IceEcho_0041.png: OK
+04_render/S01/IceEcho_0042.png: OK
+04_render/S01/IceEcho_0043.png: OK
+04_render/S01/IceEcho_0044.png: OK
+04_render/S01/IceEcho_0045.png: OK
+04_render/S01/IceEcho_0046.png: OK
+04_render/S01/IceEcho_0047.png: OK
+04_render/S01/IceEcho_0048.png: OK
+04_render/S01/IceEcho_0049.png: OK
+04_render/S01/IceEcho_0050.png: OK
+04_render/S01/IceEcho_0051.png: OK
+04_render/S01/IceEcho_0052.png: OK
+04_render/S02/IceEcho_0053.png: OK
+04_render/S02/IceEcho_0054.png: OK
+04_render/S02/IceEcho_0055.png: OK
+04_render/S02/IceEcho_0056.png: OK
+04_render/S02/IceEcho_0057.png: OK
+04_render/S02/IceEcho_0058.png: OK
+04_render/S02/IceEcho_0059.png: OK
+04_render/S02/IceEcho_0060.png: OK
+04_render/S02/IceEcho_0061.png: OK
+04_render/S02/IceEcho_0062.png: OK
+04_render/S02/IceEcho_0063.png: OK
+04_render/S02/IceEcho_0064.png: OK
+04_render/S02/IceEcho_0065.png: OK
+04_render/S02/IceEcho_0066.png: OK
+04_render/S02/IceEcho_0067.png: OK
+04_render/S02/IceEcho_0068.png: OK
+04_render/S02/IceEcho_0069.png: OK
+04_render/S02/IceEcho_0070.png: OK
+04_render/S02/IceEcho_0071.png: OK
+04_render/S02/IceEcho_0072.png: OK
+04_render/S02/IceEcho_0073.png: OK
+04_render/S02/IceEcho_0074.png: OK
+04_render/S02/IceEcho_0075.png: OK
+04_render/S02/IceEcho_0076.png: OK
+04_render/S02/IceEcho_0077.png: OK
+04_render/S02/IceEcho_0078.png: OK
+04_render/S02/IceEcho_0079.png: OK
+04_render/S02/IceEcho_0080.png: OK
+04_render/S02/IceEcho_0081.png: OK
+04_render/S02/IceEcho_0082.png: OK
+04_render/S02/IceEcho_0083.png: OK
+04_render/S02/IceEcho_0084.png: OK
+04_render/S02/IceEcho_0085.png: OK
+04_render/S02/IceEcho_0086.png: OK
+04_render/S02/IceEcho_0087.png: OK
+04_render/S02/IceEcho_0088.png: OK
+04_render/S02/IceEcho_0089.png: OK
+04_render/S02/IceEcho_0090.png: OK
+04_render/S02/IceEcho_0091.png: OK
+04_render/S02/IceEcho_0092.png: OK
+04_render/S02/IceEcho_0093.png: OK
+04_render/S02/IceEcho_0094.png: OK
+04_render/S02/IceEcho_0095.png: OK
+04_render/S02/IceEcho_0096.png: OK
+04_render/S02/IceEcho_0097.png: OK
+04_render/S02/IceEcho_0098.png: OK
+04_render/S02/IceEcho_0099.png: OK
+04_render/S02/IceEcho_0100.png: OK
+04_render/S02/IceEcho_0101.png: OK
+04_render/S02/IceEcho_0102.png: OK
+04_render/S02/IceEcho_0103.png: OK
+04_render/S02/IceEcho_0104.png: OK
+04_render/S03/IceEcho_0105.png: OK
+04_render/S03/IceEcho_0106.png: OK
+04_render/S03/IceEcho_0107.png: OK
+04_render/S03/IceEcho_0108.png: OK
+04_render/S03/IceEcho_0109.png: OK
+04_render/S03/IceEcho_0110.png: OK
+04_render/S03/IceEcho_0111.png: OK
+04_render/S03/IceEcho_0112.png: OK
+04_render/S03/IceEcho_0113.png: OK
+04_render/S03/IceEcho_0114.png: OK
+04_render/S03/IceEcho_0115.png: OK
+04_render/S03/IceEcho_0116.png: OK
+04_render/S03/IceEcho_0117.png: OK
+04_render/S03/IceEcho_0118.png: OK
+04_render/S03/IceEcho_0119.png: OK
+04_render/S03/IceEcho_0120.png: OK
+04_render/S03/IceEcho_0121.png: OK
+04_render/S03/IceEcho_0122.png: OK
+04_render/S03/IceEcho_0123.png: OK
+04_render/S03/IceEcho_0124.png: OK
+04_render/S03/IceEcho_0125.png: OK
+04_render/S03/IceEcho_0126.png: OK
+04_render/S03/IceEcho_0127.png: OK
+04_render/S03/IceEcho_0128.png: OK
+04_render/S03/IceEcho_0129.png: OK
+04_render/S03/IceEcho_0130.png: OK
+04_render/S03/IceEcho_0131.png: OK
+04_render/S03/IceEcho_0132.png: OK
+04_render/S03/IceEcho_0133.png: OK
+04_render/S03/IceEcho_0134.png: OK
+04_render/S03/IceEcho_0135.png: OK
+04_render/S03/IceEcho_0136.png: OK
+04_render/S03/IceEcho_0137.png: OK
+04_render/S03/IceEcho_0138.png: OK
+04_render/S03/IceEcho_0139.png: OK
+04_render/S03/IceEcho_0140.png: OK
+04_render/S03/IceEcho_0141.png: OK
+04_render/S03/IceEcho_0142.png: OK
+04_render/S03/IceEcho_0143.png: OK
+04_render/S03/IceEcho_0144.png: OK
+04_render/S03/IceEcho_0145.png: OK
+04_render/S03/IceEcho_0146.png: OK
+04_render/S03/IceEcho_0147.png: OK
+04_render/S03/IceEcho_0148.png: OK
+04_render/S03/IceEcho_0149.png: OK
+04_render/S03/IceEcho_0150.png: OK
+04_render/S03/IceEcho_0151.png: OK
+04_render/S03/IceEcho_0152.png: OK
+04_render/S03/IceEcho_0153.png: OK
+04_render/S03/IceEcho_0154.png: OK
+04_render/S03/IceEcho_0155.png: OK
+04_render/S03/IceEcho_0156.png: OK
+05_edit/IceEcho_Edit.blend: OK
+05_edit/README.md: OK
+05_edit/assemble.py: OK
+05_edit/media_check.py: OK
+05_edit/native_digest.py: OK
+05_edit/plates.py: OK
+05_edit/reject_cases.py: OK
+05_edit/render.py: OK
+05_edit/review_board.py: OK
+05_edit/rig_panel.py: OK
+05_edit/rig_trace.py: OK
+05_edit/studio.py: OK
+05_edit/timeline.py: OK
+06_audio/Field.wav: OK
+06_audio/IceEcho.wav: OK
+06_audio/README.md: OK
+06_audio/Wind.wav: OK
+06_audio/foley.py: OK
+07_output/IceEcho.mp4: OK
+08_preview/Overview.png: OK
+08_preview/README.md: OK
+08_preview/S01/S01_contact.png: OK
+08_preview/S01/S01_match_0027.png: OK
+08_preview/S01/S01_proxy.mp4: OK
+08_preview/S01/S01_source_0027.png: OK
+08_preview/S02/S02_contact.png: OK
+08_preview/S02/S02_match_0098.png: OK
+08_preview/S02/S02_proxy.mp4: OK
+08_preview/S02/S02_source_0098.png: OK
+08_preview/S03/S03_contact.png: OK
+08_preview/S03/S03_match_0134.png: OK
+08_preview/S03/S03_proxy.mp4: OK
+08_preview/S03/S03_source_0134.png: OK
+08_preview/Turnaround.png: OK
+08_preview/asset/Eyes.png: OK
+08_preview/asset/FaceWire.png: OK
+08_preview/asset/Fibre.png: OK
+08_preview/asset/Front.png: OK
+08_preview/asset/Hair.png: OK
+08_preview/asset/Lash.png: OK
+08_preview/asset/LoopWire.png: OK
+08_preview/asset/Meter.png: OK
+08_preview/asset/Mouth.png: OK
+08_preview/asset/Oral.png: OK
+08_preview/asset/Pack.png: OK
+08_preview/asset/Probe.png: OK
+08_preview/asset/Profile.png: OK
+08_preview/asset/RigControl.mp4: OK
+08_preview/asset/ShellWire.png: OK
+08_preview/asset/rig.json: OK
+08_preview/asset/telemetry.csv: OK
+08_preview/frame_checks.json: OK
+README.md: OK
+manifest.json: OK
+shotlist.csv: OK
+verify.py: OK

@@ -1,0 +1,342 @@
+{
+  "title": "冰脊回声 / Ice Echo",
+  "series": "BA-209/270",
+  "version": "1.0",
+  "language": "zh-CN",
+  "subject": "极地科考队员，虚构成年角色，36 岁",
+  "style": "写实取向的原生数字角色",
+  "fps": 24,
+  "frames": [
+    1,
+    156
+  ],
+  "seconds": 6.5,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "settlement": {
+    "currency": "USD",
+    "fixed_price": 40,
+    "acceptance": "客户查看后确认，当前为本地制作包"
+  },
+  "production": {
+    "blender": "4.5.18 LTS",
+    "render_engine": "Cycles",
+    "device_for_delivery": "METAL",
+    "default_device_in_scene": "CPU",
+    "sample_cap": 32,
+    "adaptive_threshold": 0.055,
+    "denoise": true,
+    "seed": 7187,
+    "motion_blur_shutter": 0.219,
+    "color_management": "AgX / Medium High Contrast",
+    "frame_format": "PNG RGB 16 bits per component",
+    "frame_count": 156,
+    "scale": "1 Blender unit = 1 cm, +Z up, facing -Y",
+    "origin": "Root between the boots at ground level",
+    "native": "01_project/IceEcho.blend",
+    "native_sha256": "401233702964f5c816a182f7f67edbb091139758bc5ecc4041bd6ebe60f38f38",
+    "edit": "05_edit/IceEcho_Edit.blend",
+    "edit_sha256": "94266b5122facb17a96d9ef926db8da767bae89deb41cfbe849c66c2a2f168c1",
+    "mix": "06_audio/IceEcho.wav",
+    "mix_sha256": "74e0b39897fc41c4398e9e49e3a478b3984184672f8cdf4f1f849936e0be80b6",
+    "movie": "07_output/IceEcho.mp4",
+    "movie_sha256": "2c320d6146a50f1287bc660ce0a2e0266f6f80199f5ba8ff8e3df4d73765b0dd",
+    "movie_streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "r_frame_rate": "24/1",
+        "duration": "6.500000",
+        "bit_rate": "11239105",
+        "nb_frames": "156"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "r_frame_rate": "0/0",
+        "duration": "6.500000",
+        "bit_rate": "195638",
+        "nb_frames": "306"
+      }
+    ],
+    "master_scene": "00 | Ice Echo",
+    "shotlist": "shotlist.csv",
+    "shots": [
+      {
+        "id": "S01",
+        "title": "测线",
+        "camera": "S01 | Traverse",
+        "frame_range": [
+          1,
+          52
+        ],
+        "source": "04_render/S01/IceEcho_%04d.png",
+        "proxy": "08_preview/S01/S01_proxy.mp4",
+        "contact_indices": [
+          1,
+          27,
+          52
+        ],
+        "check": 27
+      },
+      {
+        "id": "S02",
+        "title": "测深",
+        "camera": "S02 | Sounding",
+        "frame_range": [
+          53,
+          104
+        ],
+        "source": "04_render/S02/IceEcho_%04d.png",
+        "proxy": "08_preview/S02/S02_proxy.mp4",
+        "contact_indices": [
+          53,
+          79,
+          104
+        ],
+        "check": 98
+      },
+      {
+        "id": "S03",
+        "title": "呼应",
+        "camera": "S03 | Call",
+        "frame_range": [
+          105,
+          156
+        ],
+        "source": "04_render/S03/IceEcho_%04d.png",
+        "proxy": "08_preview/S03/S03_proxy.mp4",
+        "contact_indices": [
+          105,
+          131,
+          156
+        ],
+        "check": 134
+      }
+    ],
+    "master_dependencies": [],
+    "image_texture_files": [],
+    "external_libraries": [],
+    "hdri": [],
+    "plugins": [],
+    "external_fonts": [],
+    "simulation_caches": [],
+    "uv_sets": [],
+    "geometry_node_groups": [],
+    "export_formats": [],
+    "edit_dependencies": [
+      "04_render/S01/*.png",
+      "04_render/S02/*.png",
+      "04_render/S03/*.png",
+      "06_audio/Wind.wav",
+      "06_audio/Field.wav"
+    ],
+    "audio": "48 kHz / 24 bit stereo PCM, synthetic wind and foley only. No music or words.",
+    "other_tools": [
+      "Bundled Python 3.11.15 and NumPy 1.26.4",
+      "Python 3.9.6 standard library",
+      "FFmpeg and FFprobe 8.1.1"
+    ],
+    "scripts": [
+      "02_assets/source/arctic.py",
+      "02_assets/source/bind.py",
+      "02_assets/source/build.py",
+      "02_assets/source/face.py",
+      "02_assets/source/frost.py",
+      "02_assets/source/icefield.py",
+      "02_assets/source/lenses.py",
+      "02_assets/source/mittens.py",
+      "02_assets/source/moves.py",
+      "02_assets/source/pants.py",
+      "02_assets/source/parka.py",
+      "02_assets/source/production.py",
+      "02_assets/source/ruck.py",
+      "02_assets/source/sensors.py",
+      "02_assets/source/setup.py",
+      "02_assets/source/skeleton.py",
+      "02_assets/source/surfacing.py",
+      "02_assets/source/vellus.py",
+      "02_assets/source/vision.py",
+      "02_assets/source/voice.py",
+      "05_edit/assemble.py",
+      "05_edit/media_check.py",
+      "05_edit/native_digest.py",
+      "05_edit/plates.py",
+      "05_edit/reject_cases.py",
+      "05_edit/render.py",
+      "05_edit/review_board.py",
+      "05_edit/rig_panel.py",
+      "05_edit/rig_trace.py",
+      "05_edit/studio.py",
+      "05_edit/timeline.py",
+      "06_audio/foley.py",
+      "verify.py"
+    ]
+  },
+  "character": {
+    "mesh_and_weights": {
+      "mesh_vertices": 767843,
+      "polygons": 724067,
+      "quads": 705065,
+      "weighted_vertices": 569751,
+      "blended_vertices": 101953,
+      "weight_sum": 1.0
+    },
+    "groom": {
+      "Hair": 24239,
+      "Brow": 1536,
+      "Hood": 32961,
+      "Lash": 288,
+      "Beard": 6925
+    },
+    "rig": {
+      "bones": 63,
+      "deforming_bones": 54,
+      "constraints": {
+        "LIMIT_ROTATION": 31,
+        "IK": 4,
+        "COPY_ROTATION": 4
+      },
+      "drivers": 22
+    },
+    "components": {
+      "parts": {
+        "A | Expedition parka": 74,
+        "B | Wind hood": 8,
+        "C | Insulated trousers": 24,
+        "D | Crampon boots": 96,
+        "E | Mitts": 61,
+        "A | Glacier goggles": 20,
+        "B | Rucksack": 49,
+        "C | Webbing": 33,
+        "D | Ice lance": 65,
+        "E | Wrist terminal": 35
+      },
+      "materials": 54,
+      "modifiers": {
+        "ARMATURE": 506,
+        "SOLIDIFY": 111,
+        "BEVEL": 349,
+        "WELD": 6
+      }
+    },
+    "properties": [
+      "Blink",
+      "Focus",
+      "Call"
+    ],
+    "motion": {
+      "frames": 156,
+      "evaluated_geometry_frames": 156,
+      "max_ik_error_mm": [
+        0.0595709,
+        0.066407,
+        0.0004719,
+        0.0004904
+      ],
+      "max_grip_error_mm": 0.0,
+      "pelvis_left_wrist_head_span_cm": [
+        16.61,
+        26.9316,
+        18.9887
+      ]
+    },
+    "probe": {
+      "contact": 53,
+      "deepest_frame": 74,
+      "depth_cm": 20.701056,
+      "tip_to_rig_max_error_mm": 0.0011148,
+      "post_contact_xy_span_mm": [
+        0.0005913,
+        0.0004578
+      ]
+    },
+    "limits": "镜头角色，服装内无完整裸体，牙列按可视范围建模。呼气、雪面和旗面为关键帧与材质效果。"
+  },
+  "review": {
+    "overview": "08_preview/Overview.png",
+    "turnaround": "08_preview/Turnaround.png",
+    "control_film": "08_preview/asset/RigControl.mp4",
+    "telemetry": "08_preview/asset/telemetry.csv",
+    "stills": [
+      "Eyes.png",
+      "FaceWire.png",
+      "Fibre.png",
+      "Front.png",
+      "Hair.png",
+      "Lash.png",
+      "LoopWire.png",
+      "Meter.png",
+      "Mouth.png",
+      "Oral.png",
+      "Pack.png",
+      "Probe.png",
+      "Profile.png",
+      "ShellWire.png"
+    ],
+    "frame_data": "08_preview/frame_checks.json",
+    "worst_psnr_db": 46.95,
+    "worst_ssim": 0.989476,
+    "native_test": "02_assets/native_test.json",
+    "negative_controls": "02_assets/rejection_log.json",
+    "validator": "verify.py"
+  },
+  "rights": {
+    "title": "交付主体、授权范围及签署须由有权方另行确认",
+    "signature_status": "pending",
+    "creator": "投稿方发起，Codex 辅助生成、建模、测试和后期。真实签约方信息待填写。",
+    "customer": "平台代发的 BA-209/270 征集，实际签约主体待双方确认。",
+    "client_materials": "仅题面，未使用客户媒体",
+    "third_party_assets": [],
+    "paid_assets": [],
+    "credits": "无外部创作素材署名要求。投稿方署名方式待双方约定。",
+    "documents": [
+      "02_assets/rights.md",
+      "02_assets/agreement.md",
+      "02_assets/provenance.csv",
+      "02_assets/third_party.csv"
+    ]
+  },
+  "directories": {
+    "01_project": {
+      "files": 1,
+      "bytes": 37652046
+    },
+    "02_assets": {
+      "files": 28,
+      "bytes": 133683
+    },
+    "03_cache": {
+      "files": 1,
+      "bytes": 1002
+    },
+    "04_render": {
+      "files": 156,
+      "bytes": 1369879566
+    },
+    "05_edit": {
+      "files": 13,
+      "bytes": 152412
+    },
+    "06_audio": {
+      "files": 5,
+      "bytes": 5622287
+    },
+    "07_output": {
+      "files": 1,
+      "bytes": 9297187
+    },
+    "08_preview": {
+      "files": 33,
+      "bytes": 70078191
+    }
+  },
+  "checksums": "SHA256SUMS"
+}
